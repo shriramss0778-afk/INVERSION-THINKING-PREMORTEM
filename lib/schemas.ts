@@ -391,7 +391,7 @@ export const AgentTaskSchema = z.object({
   id: z.string().min(1),
   agentId: z.string().min(1),
   title: z.string().min(1),
-  status: z.enum(['open', 'doing', 'review', 'done']),
+  status: z.enum(['open', 'doing', 'review', 'done', 'blocked']),
   createdAt: z.string().min(1),
   updatedAt: z.string().min(1),
 });

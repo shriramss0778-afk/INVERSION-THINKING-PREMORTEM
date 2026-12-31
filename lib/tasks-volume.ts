@@ -57,7 +57,7 @@ export function tasksVolume(x: TasksVolumeInput): TasksVolume {
   const days = x.days ?? 14;
 
   // The local kanban: one lane each, so the chips add up to the kanban total.
-  const counts = { open: 0, doing: 0, review: 0, done: 0 };
+  const counts = { open: 0, doing: 0, review: 0, done: 0, blocked: 0 };
   for (const t of x.tasks) counts[t.status] += 1;
   const inFlight = counts.open + counts.doing + counts.review;
 

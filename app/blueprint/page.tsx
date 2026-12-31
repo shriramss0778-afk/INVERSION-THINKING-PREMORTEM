@@ -1,4 +1,4 @@
-import { HealthView } from '@/app/doctor/page';
+import { HealthView } from '@/components/HealthView';
 
 export const dynamic = 'force-dynamic';
 
